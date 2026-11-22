@@ -62,5 +62,5 @@ milestone task. Decisions are recorded in `docs/decisions/`.
 ## Current status
 
 - Milestone: M0 (reflex visualizer), restarted Nov 7, 2026. Old code is
-  preserved at tag `archive/v0` and branch `v0-archive`; `main` was cleared (commit message accidently mentions tag is v0-archive, just ignore this).
+  preserved at tag `archive/v0` and branch `v0-archive`; `main` was cleared (commit message accidentally mentions tag is v0-archive, just ignore this).
 - Update this line when a milestone's exit criteria are met.
