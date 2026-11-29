@@ -28,7 +28,10 @@ milestone task. Decisions are recorded in `docs/decisions/`.
   - `visual_params.schema.json` is the single source of truth for shader
     parameter names, ranges, defaults. Never hard-code parameter lists elsewhere.
   - `golden/` test clips + expected features for parity tests
-- `docs/notes/` learning notes; `docs/decisions/` ADRs
+- `docs/notes/` short, polished explainers of key concepts (e.g. how CCC works,
+  why splits group by song), written at the end of a milestone. Rough working
+  notes are not committed.
+- `docs/decisions/` ADRs
 
 ## Commands
 
@@ -57,7 +60,8 @@ milestone task. Decisions are recorded in `docs/decisions/`.
   (GitHub Actions uses OIDC). Ask before creating anything that costs money.
 - Python: type hints, ruff-clean, pytest for anything in `src/`.
 - TypeScript: strict mode, no `any` without a comment explaining why.
-- New non-obvious decisions get a short ADR in `docs/decisions/`.
+- Architecture, scope or milestone decisions get a short ADR in
+  `docs/decisions/`; smaller choices are explained in the commit message.
 
 ## Current status
 
