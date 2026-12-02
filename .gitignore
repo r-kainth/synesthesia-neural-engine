@@ -3,6 +3,7 @@ CLAUDE.local.md
 .env
 .env.*
 !.env.example
+.vscode 
 
 # --- Python ---
 __pycache__/
@@ -15,6 +16,7 @@ __pycache__/
 .coverage
 htmlcov/
 .ipynb_checkpoints/
+ml/notebooks/_local/
 
 # --- Node / Vite ---
 node_modules/
